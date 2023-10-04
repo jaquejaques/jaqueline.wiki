@@ -16,7 +16,7 @@ O software, a ser implementado, deve monitorar a presença e atividades escolare
 
 Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 
-# 2.0
+# 2.0 Posição
 
 # 2.1 Oportunidade de negócios
 

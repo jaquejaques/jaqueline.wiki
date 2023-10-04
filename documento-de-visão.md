@@ -30,7 +30,7 @@ Nosso protejo visa solucionar este problema por meio da informatização do sist
 | --- | --- |
 | que afeta | a dificuldade no controle das informações quanto á vida acadêmica dos funcionarios |
 | cujo impacto é | facilitar,evitar problemas e organizar |
-| e uma boa solução seria               |  fazer um cadastro para que só possa pegar a chave quem esta cadastrado|
+| e uma boa solução seria |  fazer um cadastro para que só possa pegar a chave quem esta cadastrado
 
 # 2.3                                              
 

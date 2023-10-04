@@ -32,7 +32,15 @@ Nosso protejo visa solucionar este problema por meio da informatização do sist
 | cujo impacto é | facilitar,evitar problemas e organizar |
 | e uma boa solução seria |  fazer um cadastro para que só possa pegar a chave quem esta cadastrado
 
-# 2.3                                              
+# 2.3 Instruções de Pocição do produto
+
+| Pára| Description |
+| --- | --- |
+| que | List all new or modified files |
+| o(a) | Show file differences that haven't been staged |                                      
+| que |                                                |
+| diferente do |                                                |
+| nosso produto |                                                |
 
 
 

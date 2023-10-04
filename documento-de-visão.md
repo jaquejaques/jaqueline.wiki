@@ -3,6 +3,6 @@
 
 | O problema seria  | a dificuldade no controle das informações quanto á vida acadêmica dos funcionarios| 
 | ------------- | ------------- | 
-|Que afeta | Content Cell  |
-|Cujo impacto é | Content Cell  | 
-|e uma boa solução seria | Content Cell  |
+|Que afeta |atrapalha o serviço dos funcionários |
+|Cujo impacto é | facilitar,evitar problemas e organizar | 
+|e uma boa solução seria | fazer um cadastro para que só possa pegar a chave quem esta cadastrado |

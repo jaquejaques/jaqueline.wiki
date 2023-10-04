@@ -1,10 +1,10 @@
-1.Introdução
+#1.Introdução
 
-1.1Propósito
+#1.1Propósito
 
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
 
-1.2Escope
+#1.2Escopo
 
 Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
 

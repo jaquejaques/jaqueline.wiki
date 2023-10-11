@@ -1,28 +1,28 @@
 # 1.Introdução
 
- ##  1.1Propósito
+ ##  1.1propósito
 
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da entrega das chaves.
 
  ##  1.2Escopo
 
-Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria para entrega de chave manualmente.
+Este protejo tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria para entrega de chave manualmente.
 
 A direção busca uma solução em software para saber quem pegou a chave.
 
-O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
+O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os servidores informado aonde esta a chave.
 
 ##  1.3Visão geral 
 
-Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
+Este documento descreve os detalhes sobre as características do software Instituto federal de ciências e tecnologia do Piauí campus angical-Piauí a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 
 # 2.0 Posição
 
 ##  2.1 Oportunidade de negócios
 
-A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
+A forma como se dá o controle e gestão da vida acadêmica dos Servidores, principalmente nas escolas, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
 
-Nosso protejo visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
+Nosso protejo visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificar os servidores, sobre quem estar com a chave.
 
 ##  2.2 Introdução do Problema
 
@@ -36,22 +36,35 @@ Nosso protejo visa solucionar este problema por meio da informatização do sist
 
 | Pára| Descrição |
 | --- | --- |
-| que | List all new or modified files |
+| que | necessita de uma ferramenta web  |
 | o(a) | Show file differences that haven't been staged |                                      
-| que |                                                |
-| diferente do |                                                |
-| nosso produto |                                                |
+| que |faz o controle da entrega das chaves |
+| diferente do | método tradicional feito manualmente e do aplicativo Acadêmico para facilitar os servidores|
+| nosso produto |é um alternativa e funcional para o problema existente.|
 
 # 3 Descrições da Parte interessada e do usuário
 
 ##  3.1 Resumo da parte interessada
 
-| Left-aligned | Center-aligned | Right-aligned |
+| Nome |Descrição | Responsabilidade |
 | :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
+| Equipe de desenvolvimento  | alunos do 2 Ano(A) do IFPI Campus Angical do Piauí    | Desenvolver soluções para o problema  |
+| Equipe de Gestão de Projeto     | Estudantes do IFPI     |Gerir o desenvolvimento da solução identificando o problema e apontando caminhos e soluções.      |
+| Cliente             |  funcionários  e alunos do campus            |      Disponibilizar informações sobre os alunos .         |
 
-  
+## 3.2 Principal necessidade da Parte Interessada
+
+| Necessidade | Prioridade |Interesses | Solução Atual| Solução Proposta | 
+| :---         |     :---:      |          ---: | :---         |     :---:      |         
+| Gerir a vida acadêmica dos alunos.   |Alta    |Manter o controle diário de entrada/saída das chaves.    | Método manual e ineficiente, utilizando um caderno de anotações.   | Exercer um método mais eficiente da vida acadêmica dos alunos e funciónarios com o auxílio de um software com maior confiabilidade que o sistema anterior.      | 
+| Notificar os responsáveis.     | Alta     |Informar os responsáveis sobre entrada/saída das chaves   |Os responsáveis recebem um SMS sobre a entrada das chaves, mas não possuem uma forma digital . |Os responsáveis receberão um SMS informando a entrada e saída das chaves, além de uma plataforma web para acessar o histórico da entrada/saída das chaves.      | 
+
+# 4 Visão geral do Produto
+
+## 4.1 Perspectiva do produto 
+
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de matriculas, existente na instituição. O leitor vai fazer a identificação de cada aluno através da matricula do auluno, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: quem pegou a chave.
+
 
 
 

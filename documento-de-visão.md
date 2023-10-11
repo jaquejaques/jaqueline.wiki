@@ -37,7 +37,7 @@ Nosso protejo visa solucionar este problema por meio da informatização do sist
 | Pára| Descrição |
 | --- | --- |
 | que | necessita de uma ferramenta web  |
-| o(a) | Show file differences that haven't been staged |                                      
+| o(a) | a escola IFPI campus angical necessita de aplicativo |                                      
 | que |faz o controle da entrega das chaves |
 | diferente do | método tradicional feito manualmente e do aplicativo Acadêmico para facilitar os servidores|
 | nosso produto |é um alternativa e funcional para o problema existente.|

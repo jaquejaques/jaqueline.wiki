@@ -34,7 +34,7 @@ Nosso protejo visa solucionar este problema por meio da informatização do sist
 
 # 2.3 Instruções de Pocição do produto
 
-| Pára| Description |
+| Pára| Descrição |
 | --- | --- |
 | que | List all new or modified files |
 | o(a) | Show file differences that haven't been staged |                                      

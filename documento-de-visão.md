@@ -2,13 +2,13 @@
 
  # 1.1Propósito
 
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da entrega das chaves.
 
  # 1.2Escopo
 
-Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
+Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria para entrega de chave manualmente.
 
-A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
+A direção busca uma solução em software para saber quem pegou a chave.
 
 O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
 

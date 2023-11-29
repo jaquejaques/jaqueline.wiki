@@ -35,4 +35,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |  UC13 - Manter corpo docente	 | Criar, alterar ou deletar um membro do corpo docente.                                                   |
 | UC14 - Fazer login|Acessar funcionalidades do sistema.                                                    |                                
 
-# 3.0
+# 3. Visão Lógica
+## 3.1 Classe
+![_kauan_APS drawio](https://github.com/jaquejaques/jaqueline/assets/144694517/ba74fe8c-8242-49c2-a3c8-f2ebb481ad02)
+

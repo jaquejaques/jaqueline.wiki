@@ -39,3 +39,14 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 3.1 Classe
 ![_kauan_APS drawio](https://github.com/jaquejaques/jaqueline/assets/144694517/ba74fe8c-8242-49c2-a3c8-f2ebb481ad02)
 
+## 3.2 Colaboração entre Classes
+
+O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+## 3.2.1 Cartão CRC
+Classe Posse
+
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |

@@ -45,8 +45,20 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 ## 3.2.1 Cartão CRC
 Classe Posse
 
+![Captura de tela de 2023-11-28 13-36-46](https://github.com/jaquejaques/jaqueline/assets/144694517/0e0e5b5b-ba03-4973-8639-1f94ccd2255a)
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+## 3.2.2 Lógica das Responsabilidades
+**Classe : posse
+**responsabilidade**: cadastrar() - Cadastrar a posse de uma chave
+para um usuario:
+* criar um objeto usuário com os dados repassados
+* criar um objeto chave com os dados repassados
+* verificar se o usurio existe
+* verificar se a chave existe
+* verificar se a chave esta disponível
+* verificar autorização do usuário para posse-da chave
+
+**responsabilidade**: emAberto() - Listar as chaves não devolvidas.
+* verificar as posses sem data de evolução
+* criar uma lista de posses em abertos
+

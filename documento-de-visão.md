@@ -20,7 +20,7 @@ Este documento descreve os detalhes sobre as características do software Instit
 
 ##  2.1 Oportunidade de negócios
 
-A forma como se dá o controle e gestão da vida acadêmica dos Servidores, principalmente nas escolas, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
+A forma como se dá o controle da vida dos Servidores, para facilitar, não se adequa às necessidades das normas da escola. em alguns casos, ineficiente em manter os dados relacionados as pessoas.
 
 Nosso protejo visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificar os servidores, sobre quem estar com a chave.
 

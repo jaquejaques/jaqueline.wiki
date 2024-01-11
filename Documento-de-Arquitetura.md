@@ -40,7 +40,7 @@ Classe Posse
 
 ## 3.2.2 Lógica das Responsabilidades
 
-**Classe : posse
+**Classe** : posse
 
 **responsabilidade**: cadastrar() - Cadastrar a posse de uma chave  para um usuário:
 * criar um objeto usuário com os dados repassados

@@ -41,15 +41,16 @@ Classe Posse
 ## 3.2.2 Lógica das Responsabilidades
 **Classe : posse
 **responsabilidade**: cadastrar() - Cadastrar a posse de uma chave
-para um usuario:
+para um usuáriom:
 * criar um objeto usuário com os dados repassados
 * criar um objeto chave com os dados repassados
-* verificar se o usurio existe
+* verificar se o usuário existe
 * verificar se a chave existe
 * verificar se a chave esta disponível
 * verificar autorização do usuário para posse-da chave
 
-**responsabilidade**: emAberto() - Listar as chaves não devolvidas.
+**responsabilidade**: Em Aberto() - cadastrar a posse de uma chave para usuário.
 * verificar as posses sem data de evolução
 * criar uma lista de posses em abertos
+* exibir os dados da chave e usuário da lista de posse em aberto 
 

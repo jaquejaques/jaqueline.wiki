@@ -11,11 +11,11 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.1  Atores de Casos de Uso
 | Ator| Descrição |
 | --- | --- |
-|Adm(Diretor)	 | O adm irá manter os dados do corpo docente, dos alunos e poderá consultar os dados dos alunos |
-| Aluno |O aluno irá registrar sua entrada e saída e poderá consultar seus dados |
-| Responsável| O responsável pode consultar os dados do aluno e será notificado da sua entrada e saída                                                                       |
-|Professor| O professor pode consultar dados dos alunos e gerar notificação                                                                        |
-|Secretário| O secretário pode registrar nota e consultar dados dos aluno                                                                        |
+|coordenador	 | O coordenador poderá ter acesso, de quem esta com a chave pelo site.  |
+| professor | ele vai poder autorizar o usuário, a pegar a chave.    |
+| usuário| Os dados do usuário estará no site, para ter o controle de entrada e saída                                                                        |
+|vigilante| vai cadastrar as pessoas no site para ter a visualização de quem esta com a chave.                                                                         |
+                                                                       
 
 ## 2.2  Descrições de Casos de Uso
 | Caso de Uso	 | Descrição |

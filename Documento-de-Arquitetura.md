@@ -39,9 +39,10 @@ Classe Posse
 ![Captura de tela de 2023-11-28 13-36-46](https://github.com/jaquejaques/jaqueline/assets/144694517/0e0e5b5b-ba03-4973-8639-1f94ccd2255a)
 
 ## 3.2.2 Lógica das Responsabilidades
+
 **Classe : posse
-**responsabilidade**: cadastrar() - Cadastrar a posse de uma chave
-para um usuáriom:
+
+**responsabilidade**: cadastrar() - Cadastrar a posse de uma chave  para um usuário:
 * criar um objeto usuário com os dados repassados
 * criar um objeto chave com os dados repassados
 * verificar se o usuário existe

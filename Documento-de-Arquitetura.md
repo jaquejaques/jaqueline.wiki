@@ -20,10 +20,10 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.2  Descrições de Casos de Uso
 | Caso de Uso	 | Descrição |
 | --- | --- |
-| UC01 - fazer o controle das chaves	 | de quem pegou, e de qual sala. |
+| UC01 - fazer o controle das chaves	 | . |
 | `UC02 - a limpeza das salas	 |  facilita para que os servidores não fique perdido, sem saber onde está a chave . |
 | UC03 - Devolução	| entregar a chave em segurança .                                                   |                                                                                                                      
-                                                              
+ | UC04 - | Entrada e saída | saber qual usuário está com a chave                                                       
                                                                                                                                               
 
 # 3. Visão Lógica
